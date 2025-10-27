@@ -1,0 +1,793 @@
+.about-us {
+  background-color: #ffffff;
+  overflow: hidden;
+  width: 100%;
+  min-width: 1440px;
+  min-height: 2485px;
+  position: relative;
+}
+
+.about-us .BG {
+  position: absolute;
+  top: 96px;
+  left: 0;
+  width: 1440px;
+  height: 5761px;
+  display: flex;
+  flex-direction: column;
+}
+
+.about-us .img {
+  height: 1440px;
+  width: 1440px;
+  object-fit: cover;
+}
+
+.about-us .img-2 {
+  height: 948px;
+  align-self: center;
+  margin-top: 1px;
+  width: 1440px;
+  object-fit: cover;
+}
+
+.about-us .img-3 {
+  margin-left: -18650px;
+  height: 1440px;
+  align-self: center;
+  margin-top: 3952px;
+  width: 1440px;
+  object-fit: cover;
+}
+
+.about-us .img-4 {
+  margin-left: -18650px;
+  height: 1440px;
+  align-self: center;
+  width: 1440px;
+  object-fit: cover;
+}
+
+.about-us .rectangle {
+  position: absolute;
+  top: 813px;
+  left: 322px;
+  width: 1072px;
+  height: 250px;
+  background-color: #ffffff;
+}
+
+.about-us .div {
+  position: absolute;
+  top: 1161px;
+  left: 322px;
+  width: 1072px;
+  height: 250px;
+  background-color: #ffffff;
+}
+
+.about-us .rectangle-2 {
+  position: absolute;
+  top: 1509px;
+  left: 322px;
+  width: 1072px;
+  height: 250px;
+  background-color: #ffffff;
+}
+
+.about-us .footer {
+  position: absolute;
+  top: 1870px;
+  left: 0;
+  width: 1443px;
+  height: 570px;
+  background-color: transparent;
+}
+
+.about-us .social-media {
+  position: absolute;
+  top: 501px;
+  left: 741px;
+  width: 509px;
+  height: 69px;
+  display: flex;
+  gap: 41px;
+}
+
+.about-us .img-5 {
+  width: 69px;
+  height: 69px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.about-us .element-apusfly-all {
+  position: absolute;
+  top: 515px;
+  left: 53px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Atkinson Hyperlegible-Regular", Helvetica;
+  font-weight: 400;
+  color: transparent;
+  font-size: 32px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about-us .text-wrapper {
+  color: #000000;
+}
+
+.about-us .span {
+  color: #02b150;
+}
+
+.about-us .page-break {
+  position: absolute;
+  top: 462px;
+  left: 0;
+  width: 1440px;
+  height: 2px;
+}
+
+.about-us .footer-right {
+  width: 541px;
+  height: 275px;
+  top: 80px;
+  left: 707px;
+  gap: 133px;
+  position: absolute;
+  display: flex;
+}
+
+.about-us .product {
+  width: 205px;
+  height: 275px;
+  display: flex;
+  flex-direction: column;
+  gap: 29px;
+}
+
+.about-us .text-wrapper-2 {
+  width: 117px;
+  height: 40px;
+  font-family: "Atkinson Hyperlegible-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about-us .frame {
+  width: 203px;
+  height: 206px;
+  gap: 22px;
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.about-us .text-wrapper-3 {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1.00px;
+  font-family: "Atkinson Hyperlegible-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 28px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about-us .text-wrapper-4 {
+  position: relative;
+  align-self: stretch;
+  font-family: "Atkinson Hyperlegible-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 28px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about-us .company {
+  width: 205px;
+  height: 104px;
+  display: flex;
+  flex-direction: column;
+  gap: 29px;
+}
+
+.about-us .text-wrapper-5 {
+  width: 140px;
+  height: 40px;
+  font-family: "Atkinson Hyperlegible-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about-us .div-wrapper {
+  width: 203px;
+  height: 35px;
+  gap: 15px;
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.about-us .footer-left {
+  top: 73px;
+  left: 47px;
+  width: 444px;
+  height: 327px;
+  flex-direction: column;
+  position: absolute;
+  display: flex;
+}
+
+.about-us .apus-fly {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 2px;
+  width: 151px;
+  height: 50px;
+  font-family: "Atkinson Hyperlegible-Bold", Helvetica;
+  font-weight: 700;
+  color: transparent;
+  font-size: 40px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about-us .revolutionizing {
+  margin-left: 2px;
+  width: 438px;
+  height: 113px;
+  margin-top: 19px;
+  font-family: "Atkinson Hyperlegible-Regular", Helvetica;
+  font-weight: 400;
+  color: transparent;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about-us .text-wrapper-6 {
+  color: #00b0ff;
+}
+
+.about-us .frame-2 {
+  width: 389px;
+  height: 145px;
+  gap: 20px;
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.about-us .group {
+  position: relative;
+  width: 292px;
+  height: 35px;
+}
+
+.about-us .text-wrapper-7 {
+  position: absolute;
+  top: 0;
+  left: 31px;
+  font-family: "Atkinson Hyperlegible-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 28px;
+  letter-spacing: 0;
+  line-height: normal;
+  text-decoration: underline;
+}
+
+.about-us .image {
+  top: 6px;
+  position: absolute;
+  left: 0;
+  width: 25px;
+  height: 25px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.about-us .group-2 {
+  position: relative;
+  width: 252px;
+  height: 35px;
+}
+
+.about-us .image-2 {
+  top: 5px;
+  position: absolute;
+  left: 0;
+  width: 25px;
+  height: 25px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.about-us .group-3 {
+  position: relative;
+  width: 220px;
+  height: 35px;
+}
+
+.about-us .page-break-2 {
+  position: absolute;
+  top: -2px;
+  left: 1px;
+  width: 1439px;
+  height: 2px;
+}
+
+.about-us .linked-in {
+  position: absolute;
+  top: 1174px;
+  left: 755px;
+  width: 45px;
+  height: 45px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.about-us .linked-in-2 {
+  top: 828px;
+  left: 732px;
+  position: absolute;
+  width: 45px;
+  height: 45px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.about-us .linked-in-3 {
+  top: 1526px;
+  left: 823px;
+  position: absolute;
+  width: 45px;
+  height: 45px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.about-us .pricing {
+  position: absolute;
+  top: 130px;
+  left: 82px;
+  width: 1279px;
+  height: 230px;
+  display: flex;
+}
+
+.about-us .the-visionaries {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: 1277px;
+  height: 230px;
+  font-family: "Akatab-Bold", Helvetica;
+  font-weight: 700;
+  color: transparent;
+  font-size: 70px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 115px;
+}
+
+.about-us .navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1450px;
+  height: 93px;
+}
+
+.about-us .rectangle-3 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1440px;
+  height: 93px;
+  background-color: #000000;
+}
+
+.about-us .get-started-banner {
+  position: absolute;
+  top: 0;
+  left: 1258px;
+  width: 157px;
+  height: 93px;
+}
+
+.about-us .rectangle-4 {
+  position: absolute;
+  top: 25px;
+  left: 0;
+  width: 155px;
+  height: 42px;
+  background-color: #d9d9d980;
+  border-radius: 10px;
+}
+
+.about-us .text-wrapper-8 {
+  position: absolute;
+  top: 1px;
+  left: 3px;
+  width: 150px;
+  height: 93px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Akatab-Bold", Helvetica;
+  font-weight: 700;
+  color: #02b150;
+  font-size: 25px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about-us .text-wrapper-9 {
+  left: 953px;
+  width: 85px;
+  height: 92px;
+  position: absolute;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Akatab-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 25px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about-us .text-wrapper-10 {
+  left: 843px;
+  width: 110px;
+  height: 93px;
+  position: absolute;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Akatab-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 25px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about-us .text-wrapper-11 {
+  left: 708px;
+  width: 135px;
+  height: 93px;
+  position: absolute;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Akatab-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 25px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about-us .text-wrapper-12 {
+  position: absolute;
+  top: 0;
+  left: 513px;
+  width: 195px;
+  height: 93px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Akatab-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 25px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about-us .p {
+  position: absolute;
+  top: 12px;
+  left: 44px;
+  width: 167px;
+  height: 66px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Atkinson Hyperlegible-Bold", Helvetica;
+  font-weight: 700;
+  color: transparent;
+  font-size: 40px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about-us .text-wrapper-13 {
+  color: #ffffff;
+}
+
+.about-us .drone {
+  position: absolute;
+  top: 3481px;
+  left: -9311px;
+  width: 129px;
+  height: 44px;
+  aspect-ratio: 2.91;
+}
+
+.about-us .text-wrapper-14 {
+  position: absolute;
+  top: 326px;
+  left: 172px;
+  height: 115px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  font-family: "Akatab-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 32px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 115px;
+  white-space: nowrap;
+}
+
+.about-us .jonel-corporatestyle {
+  position: absolute;
+  top: 465px;
+  left: 72px;
+  width: 250px;
+  height: 250px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.about-us .text-wrapper-15 {
+  position: absolute;
+  top: 973px;
+  left: 330px;
+  width: 1037px;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Akatab-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 24px;
+  text-align: justify;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about-us .leo-pallorina-co {
+  position: absolute;
+  top: 813px;
+  left: 332px;
+  width: 982px;
+  height: 137px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Akatab-Bold", Helvetica;
+  font-weight: 700;
+  color: #02b150;
+  font-size: 64px;
+  text-align: justify;
+  letter-spacing: 0;
+  line-height: 60px;
+}
+
+.about-us .text-wrapper-16 {
+  position: absolute;
+  top: 1294px;
+  left: 330px;
+  width: 1037px;
+  height: 117px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Akatab-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 24px;
+  text-align: justify;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about-us .mhykel-lupac {
+  position: absolute;
+  top: 1161px;
+  left: 330px;
+  width: 402px;
+  height: 133px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Akatab-Bold", Helvetica;
+  font-weight: 700;
+  color: #02b150;
+  font-size: 64px;
+  text-align: justify;
+  letter-spacing: 0;
+  line-height: 60px;
+}
+
+.about-us .text-wrapper-17 {
+  position: absolute;
+  top: 1630px;
+  left: 332px;
+  width: 1037px;
+  height: 142px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Akatab-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 24px;
+  text-align: justify;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about-us .prinze-bernardo {
+  position: absolute;
+  top: 1519px;
+  left: 330px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Akatab-Bold", Helvetica;
+  font-weight: 700;
+  color: #02b150;
+  font-size: 64px;
+  text-align: justify;
+  letter-spacing: 0;
+  line-height: 60px;
+}
+
+.about-us .leo-corporatestyle {
+  position: absolute;
+  top: 813px;
+  left: 72px;
+  width: 250px;
+  height: 250px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.about-us .mhykel {
+  position: absolute;
+  top: 1161px;
+  left: 72px;
+  width: 250px;
+  height: 250px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.about-us .prinze {
+  position: absolute;
+  top: 1509px;
+  left: 72px;
+  width: 250px;
+  height: 250px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.about-us .text-wrapper-18 {
+  position: absolute;
+  top: 0;
+  left: 1038px;
+  width: 195px;
+  height: 93px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Akatab-Bold", Helvetica;
+  font-weight: 700;
+  color: #02b150;
+  font-size: 25px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about-us .rectangle-5 {
+  position: absolute;
+  top: 465px;
+  left: 322px;
+  width: 1072px;
+  height: 250px;
+  background-color: #ffffff;
+}
+
+.about-us .group-4 {
+  position: absolute;
+  top: 468px;
+  left: 330px;
+  width: 1041px;
+  height: 253px;
+}
+
+.about-us .linked-in-4 {
+  top: 7px;
+  left: 398px;
+  position: absolute;
+  width: 45px;
+  height: 45px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.about-us .i-m-building-a {
+  position: absolute;
+  top: 111px;
+  left: 0;
+  width: 1037px;
+  height: 142px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Akatab-Bold", Helvetica;
+  font-weight: 700;
+  color: transparent;
+  font-size: 24px;
+  text-align: justify;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about-us .jonel-orale-founder {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Akatab-Bold", Helvetica;
+  font-weight: 700;
+  color: #02b150;
+  font-size: 64px;
+  text-align: justify;
+  letter-spacing: 0;
+  line-height: 60px;
+}
